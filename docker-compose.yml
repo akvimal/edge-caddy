@@ -42,6 +42,7 @@ services:
       - "8001:8001"   # market-data-backend
       - "8002:8002"   # execution-backend
       - "8004:8004"   # accounts-backend
+      - "8005:8005"   # watcher-backend
     volumes:
       - ./Caddyfile:/etc/caddy/Caddyfile:ro
       - ./sites:/etc/caddy/sites:ro

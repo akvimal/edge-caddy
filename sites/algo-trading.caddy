@@ -34,3 +34,8 @@
 {$ALGO_DOMAIN}:8004 {
 	reverse_proxy algo-accounts-backend:8000
 }
+
+# Log-only setup watcher.
+{$ALGO_DOMAIN}:8005 {
+	reverse_proxy algo-watcher-backend:8000
+}
